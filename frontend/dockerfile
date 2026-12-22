@@ -20,5 +20,8 @@ ENV PORT=3000
 # Expose the port the app runs on
 EXPOSE 3000
 
+# user id for security and no sudo access
+USER 65532:65532
+
 # Run the app
 CMD ["npm", "run" ,"dev"]
